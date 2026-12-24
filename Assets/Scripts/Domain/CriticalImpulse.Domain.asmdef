@@ -1,0 +1,5 @@
+{
+    "name": "CriticalImpulse.Domain",
+    "rootNamespace": "CriticalImpulse.Domain",
+    "noEngineReferences": true
+}

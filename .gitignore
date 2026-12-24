@@ -1,0 +1,30 @@
+# Unity-generated caches, builds, and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+sysinfo.txt
+crashlytics-build.properties
+
+# Generated IDE files and C# build output
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
